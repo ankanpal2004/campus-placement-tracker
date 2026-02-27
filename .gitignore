@@ -1,0 +1,9 @@
+node_modules
+Server/node_modules
+client/node_modules
+.env
+Server/.env
+ai-service/venv
+venv
+__pycache__
+*.pyc
